@@ -1,8 +1,10 @@
 <Solution>
   <Folder Name="/Solution Items/">
+    <File Path="../.env.example" />
     <File Path="../.gitattributes" />
     <File Path="../.gitignore" />
     <File Path="../azure-pipelines.yml" />
+    <File Path="../docker-compose.yml" />
     <File Path="../LICENSE" />
     <File Path="../README.md" />
     <File Path="../typos.toml" />
@@ -22,5 +24,4 @@
     <Deploy />
   </Project>
   <Project Path="Sway.Web.Mvc/Sway.Web.Mvc.csproj" />
-  <Project Path="Sway.WebApi/Sway.WebApi.csproj" />
 </Solution>

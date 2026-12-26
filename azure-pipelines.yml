@@ -13,6 +13,7 @@ variables:
   solution: '**/*.slnx'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
+  dotnetSdkVersion: '11.0.x'
 
 steps:
   - task: CmdLine@2
@@ -28,10 +29,15 @@ steps:
       version: "22.x"
     displayName: "Install Node.js"
 
-  - script: |
-      npm ci
+  - script: npm ci
     workingDirectory: $(System.DefaultWorkingDirectory)/src
     displayName: "Install Npm dependencies"
+
+  - task: UseDotNet@2
+    displayName: Install .NET SDK
+    inputs:
+      packageType: 'sdk'
+      version: '$(dotnetSdkVersion)'
 
   - task: NuGetToolInstaller@1
 
