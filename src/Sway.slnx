@@ -22,5 +22,4 @@
     <Deploy />
   </Project>
   <Project Path="Sway.Web.Mvc/Sway.Web.Mvc.csproj" />
-  <Project Path="Sway.WebApi/Sway.WebApi.csproj" />
 </Solution>
